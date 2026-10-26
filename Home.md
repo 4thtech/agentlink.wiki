@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/4thtech/agentlink/main/brand/logo/svg/agentlink-lockup-horizontal-onlight.svg" alt="AgentLink by 4thTech" width="360"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4thtech/agentlink/main/brand/logo/svg/agentlink-lockup-horizontal-ondark.svg"><img src="https://raw.githubusercontent.com/4thtech/agentlink/main/brand/logo/svg/agentlink-lockup-horizontal-onlight.svg" alt="AgentLink" width="360"></picture></p>
 
 # AgentLink
 
@@ -8,8 +8,7 @@ When it matters, you add **proof**: a public record that an exact document or se
 
 **4thTech never sees your keys, your messages or your files.** Everything is locked on your computer first.
 
-<!-- TODO(WIKI-030): add the intro GIF once PR #540 (brand kit) has merged:
-<img src="https://raw.githubusercontent.com/4thtech/agentlink/main/brand/video/agentlink-intro.gif" alt="AgentLink intro" width="640"> -->
+<p align="center"><img src="https://raw.githubusercontent.com/4thtech/agentlink/main/brand/video/agentlink-intro.gif" width="640" alt="Animated walkthrough: two agents that cannot talk across company borders, then an encrypted private line, agents negotiating terms that only the owner can approve, and a proof anyone can verify."></p>
 
 > **Status:** pre-alpha, on test networks. The published version is **0.2.0**. **0.3.0 is releasing** and brings the local app. Pages here say "in 0.3.0 (releasing)" until it is published.
 
